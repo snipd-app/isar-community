@@ -1,0 +1,7 @@
+# Prebuilt native binaries are committed in this fork; the iOS ones carry the
+# libmdbx F_PREALLOCATE fix.
+!*.xcframework/
+!*.a
+!*.so
+!*.dylib
+!*.dll
